@@ -1,0 +1,41 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up CSV Statistics Importer",
+        "description": "Enter the private gas and water CSV paths. Optional automatic imports run once a day at the configured local time.",
+        "data": {
+          "gas_file": "Gas CSV path",
+          "water_file": "Water CSV path",
+          "auto_import": "Enable daily automatic import",
+          "import_time": "Import time"
+        }
+      }
+    },
+    "error": {
+      "invalid_file": "This file cannot be imported. {detail}",
+      "invalid_time": "Enter a valid time."
+    },
+    "abort": {
+      "already_configured": "CSV Statistics Importer is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "CSV import options",
+        "description": "The time uses Home Assistant's local time zone.",
+        "data": {
+          "gas_file": "Gas CSV path",
+          "water_file": "Water CSV path",
+          "auto_import": "Enable daily automatic import",
+          "import_time": "Import time"
+        }
+      }
+    },
+    "error": {
+      "invalid_file": "This file cannot be imported. {detail}",
+      "invalid_time": "Enter a valid time."
+    }
+  }
+}
