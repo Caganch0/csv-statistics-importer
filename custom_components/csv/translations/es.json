@@ -1,0 +1,41 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configurar CSV Statistics Importer",
+        "description": "Indica los archivos privados de gas y agua. La importación automática es opcional y se ejecuta una vez al día, a la hora local de Home Assistant.",
+        "data": {
+          "gas_file": "Ruta del CSV de gas",
+          "water_file": "Ruta del CSV de agua",
+          "auto_import": "Activar importación automática diaria",
+          "import_time": "Hora de importación"
+        }
+      }
+    },
+    "error": {
+      "invalid_file": "No se puede importar este archivo. {detail}",
+      "invalid_time": "Indica una hora válida."
+    },
+    "abort": {
+      "already_configured": "CSV Statistics Importer ya está configurado."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opciones de importación de CSV",
+        "description": "La hora se interpreta en la zona horaria de Home Assistant.",
+        "data": {
+          "gas_file": "Ruta del CSV de gas",
+          "water_file": "Ruta del CSV de agua",
+          "auto_import": "Activar importación automática diaria",
+          "import_time": "Hora de importación"
+        }
+      }
+    },
+    "error": {
+      "invalid_file": "No se puede importar este archivo. {detail}",
+      "invalid_time": "Indica una hora válida."
+    }
+  }
+}
