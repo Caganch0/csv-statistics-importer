@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.csv
+*.db*
+*.zip
+*.rar
+.env
+secrets.yaml
+.storage/
+datos_consumo/
+[Bb]ackup*/
