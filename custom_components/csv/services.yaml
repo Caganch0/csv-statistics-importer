@@ -1,0 +1,10 @@
+import_statistics:
+  name: Importar estadísticas
+  description: Valida e importa las facturas nuevas de un fichero CSV.
+  fields:
+    file:
+      name: Archivo CSV
+      description: Ruta completa del fichero CSV dentro de /config/datos_consumo.
+      required: true
+      selector:
+        text:
